@@ -1,2 +1,1 @@
-# JmRace
-Just for fun 
+Jay-Hub
